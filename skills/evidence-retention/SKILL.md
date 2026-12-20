@@ -1,6 +1,6 @@
 ---
 name: evidence-retention
-description: 劳动者证据留存与文档化。当用户谈到在职留证、保存证据、聊天记录/邮件固定、工作证据备份、整理时间线、写证据清单，或担心「没有证据」「只是口头说的」时使用。适用于劳动争议、离职纠纷、欠薪、调岗待岗等场景。不适用于 pure 编程议题（labor 词面的技术语境），也不适用于已进入谈判或仲裁阶段的文书起草（分别由 resignation-negotiation、labor-arbitration 处理，但可由分诊指引跳转）。
+description: 劳动者证据留存与文档化。当用户谈到在职留证、保存证据、聊天记录/邮件固定、工作证据备份、整理时间线、写证据清单，或担心「没有证据」「只是口头说的」时使用。适用于劳动争议、离职纠纷、欠薪、调岗待岗等场景的证据问题；但「去哪投诉欠薪/社保」类行政投诉问题由 administrative-complaint 处理，谈判与仲裁阶段的文书由 resignation-negotiation、labor-arbitration 处理（可由分诊指引跳转）。不适用于编程语境的 labor 词面。
 ---
 
 # 证据留存与文档化
