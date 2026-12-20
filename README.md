@@ -26,6 +26,7 @@
 | OpenCode | `~/.config/opencode/skills/<名称>/` | `.opencode/skills/` | 自动兼容 `~/.claude/skills/` 与 `.agents/skills/` |
 | Codex | `~/.codex/skills/<名称>/`（**跳过软链接，需拷贝**） | `.agents/skills/` | 也读 `/etc/codex/skills` |
 | DeepSeek Harness (DSH) | `~/.dsh/skills/<名称>/` | `.dsh/skills/` 或 `.agents/skills/` | 支持消息中 `/skill名` 显式调用 |
+| WorkBuddy（腾讯） | `~/.workbuddy/skills/<名称>/`，重启生效 | — | 或客户端「+ 添加技能 → 上传技能」导入；支持消息中调用 |
 
 **通用捷径**：`~/.agents/skills/` 被 ZCode、OpenCode、Codex、DSH 共同识别——装一处，四工具全通。
 
