@@ -9,11 +9,9 @@
 ## 安装
 
 ```
-/plugin marketplace add <owner>/labor-rights
-/plugin install labor-rights@labor-rights
+/plugin marketplace add fencehead/china-labor-rights-plugin
+/plugin install labor-rights@china-labor-rights-plugin
 ```
-
-（GitHub 仓库建立后把 `<owner>` 替换为实际账号名。）
 
 ## 安装到其他工具
 
