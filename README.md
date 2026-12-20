@@ -33,7 +33,7 @@
 或运行一键脚本（拷贝方式，兼容所有工具）：
 
 ```bash
-bash install.sh ~/.agents/skills
+bash install.sh ~/.agents/skills   # 目标目录按所用工具传入（见上表）
 ```
 
 ## 五个技能
