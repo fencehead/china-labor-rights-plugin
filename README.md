@@ -15,6 +15,26 @@
 
 （GitHub 仓库建立后把 `<owner>` 替换为实际账号名。）
 
+## 安装到其他工具
+
+本 plugin 的 skill 采用开放的 Agent Skills 标准（`SKILL.md` 目录格式），以下工具可直接使用：
+
+| 工具 | 用户级安装路径 | 项目级路径 | 说明 |
+|---|---|---|---|
+| Claude Code | `/plugin marketplace add` 安装 | `.claude/skills/` | 完整 plugin 支持 |
+| ZCode | `~/.zcode/skills/<名称>/` | `<项目>/.zcode/skills/` | 也识别 `.agents/skills/`；GUI 设置→Skills 可导入 |
+| OpenCode | `~/.config/opencode/skills/<名称>/` | `.opencode/skills/` | 自动兼容 `~/.claude/skills/` 与 `.agents/skills/` |
+| Codex | `~/.codex/skills/<名称>/`（**跳过软链接，需拷贝**） | `.agents/skills/` | 也读 `/etc/codex/skills` |
+| DeepSeek Harness (DSH) | `~/.dsh/skills/<名称>/` | `.dsh/skills/` 或 `.agents/skills/` | 支持消息中 `/skill名` 显式调用 |
+
+**通用捷径**：`~/.agents/skills/` 被 ZCode、OpenCode、Codex、DSH 共同识别——装一处，四工具全通。
+
+或运行一键脚本（拷贝方式，兼容所有工具）：
+
+```bash
+bash install.sh ~/.agents/skills
+```
+
 ## 五个技能
 
 | 技能 | 适用场景 |
