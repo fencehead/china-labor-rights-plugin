@@ -8,7 +8,12 @@
 
 ## 安装
 
-（待补：marketplace / 本地路径安装方式）
+```
+/plugin marketplace add <owner>/labor-rights
+/plugin install labor-rights@labor-rights
+```
+
+（GitHub 仓库建立后把 `<owner>` 替换为实际账号名。）
 
 ## 五个技能
 
